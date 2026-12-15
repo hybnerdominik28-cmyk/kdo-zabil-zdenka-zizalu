@@ -2,93 +2,93 @@ const people = [
   {
     name: "Dominik Hybner",
     short: "DH",
-    role: "Vedoucí směny",
+    role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Ráno jsem kontroloval časy všech strojů a rozpis směny. Zdeněk měl podle mě vstoupit jen do skladu.",
-      "Počkali jsme na příjezd bezpečí. Teprve potom jsme směli přistoupit k Vigelu 5.",
-      "O incidentu jsem se dozvěděl od Veroslava. Je možné, že viděl víc, než přiznal; Roman zase tvrdí opak."
+      "Zdeněk mi ve 18:14 řekl, že má kontrolovat nový příkaz u Vigelu 5. Potom jsem vrátil papíry do dispečinku.",
+      "Ve 18:22 jsem byl u G02 a dělal dohled nad pořadníkem výroby. Nebyl jsem u G01.",
+      "Viděl jsem Veroslava odejít od G02 směrem ke skladu. Podle jeho vlastního vysvětlení šel hledat Zdeňka."
     ],
     clueName: "Rozpis směny",
-    clue: "Rozpis potvrzuje přítomnost všech sedmi osob ve výrobní hale, ale ne jejich přesnou pozici."
+    clue: "Rozpis potvrzuje: Dominik kontroloval G02, Veroslav krátce vybíhal ke skladu a Michal zůstal u ovládání G01."
   },
   {
     name: "Veroslav Schmidt",
     short: "VS",
-    role: "Programátor G-kódů",
+    role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Hádku jsme měli o tom, jestli je nový G-kód vůbec hotový. Zdeněk byl proti a nechtěl ho potvrdit.",
-      "Čas incidentu jsem strávil u G02. Během kontroly jsem viděl někoho stát u G01.",
-      "Domnívám se, že Zdeňka nezabil spor o G-kód. Luboš tvrdí, že povolení zadal Michal, ale já viděl, že to mohl být Dominik."
+      "Zdeněk odmítl můj upravený G-kód potvrdit. Řekl, že nejprve chce ověřit bezpečnostní zónu.",
+      "Od 18:21 do 18:24 jsem opravoval G02. Stroj i ovládací panel měl jsem v pořádku.",
+      "Luboš mi říkal, že Zdeněk dostal pokyn od obsluhy G01. Nevím, zda šlo o Michala nebo o někoho jiného."
     ],
     clueName: "Kamera G02",
-    clue: "Kamera ukazuje Veroslava u G02 včas ve 18:22 i ve 18:24. Pořádně zachycuje i část pohybu u G01."
+    clue: "Ve 18:21 a 18:24 je Veroslav jasně vidět u G02. V kritické době proto nebyl u ovládání G01."
   },
   {
     name: "Michal Fukárek",
     short: "MF",
-    role: "Obsluha CNC strojů",
+    role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Zdeněk mi měl schválit nový postup u G01. Neříkal jsem mu, aby vstoupil do bezpečnostní zóny.",
-      "Od 18:20 jsem měl vstup jen k ovládacímu panelu. Nic jsem nerozbaloval ani nepřemisťoval.",
-      "Před incidentem jsem viděl u Vigelu 5 Josefa. Později Ondřej tvrdil, že tam byl Roman."
+      "Zdeněk měl u G01 zkontrolovat středový pohyb. Ptali jsme se, jestli je v nové poloze bezpečný.",
+      "Panel G01 jsem ovládal od 18:20. Potom jsem slyšel upozornění a Zdeněk stál blízko stroje.",
+      "Josefa jsem viděl u G02. Nebyl jsem si jistý, jestli Roman nebo Luboš seděl u dispečinku."
     ],
     clueName: "Záznam ovládání",
-    clue: "Log G01 eviduje krátké ovládání ve 18:22. Autor příkazu je kódován běžným účtem skupiny obsluhy."
+    clue: "Účet obsluhy G01 zadal ve 18:22 příkaz. Log ale neumí bezpečně určit konkrétního uživatele."
   },
   {
     name: "Ondřej Němec",
     short: "ON",
-    role: "Údržbář",
+    role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Ve 18:21 jsem byl na zkoušce nouzového zastavení. G01 i G02 byly tehdy funkční.",
-      "Na podlaze u Vigelu 5 jsem viděl modrý textil, kovovou frézu i stopy po dvou různých botách.",
-      "Podle zvuku cinknul přímočarý nástroj. Josef se mi zdál nejblíže, ale Roman mohl použít skladovou cestu."
+      "Ve 18:21 jsem kontroloval nouzové zastavení u G01 i G02. Oba stroje fungovaly správně.",
+      "Před incidentem jsem viděl Zdeňka u Vigelu 5. Michal byl tehdy blízko ovládacího panelu G01.",
+      "Po nárazu se stroje zastavily samy. Podle stop se programový pohyb spustil z ovládání G01."
     ],
     clueName: "Údržbářský protokol",
-    clue: "G01 i G02 změnily stav ochrany ve 18:22. Programovou změnu aktivoval uživatel, nikoli porucha stroje."
+    clue: "Všechny stroje fungovaly až do 18:22. Po změně kódu se G01 sám pohyboval, G02 zůstal v klidu."
   },
   {
     name: "Roman Beran",
     short: "RB",
-    role: "Skladník",
+    role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "S Zdeňkem jsme se ve skladu mluvili o návrhu. On potom šel k Vigelu 5.",
-      "Přenosnou bednu jsem přesunul podle pokynu. Neviděl jsem, kdo ji otevřel.",
-      "Předtím jsem viděl Luboše u dispečinku. Kdyby chtěl Zdeňka sledovat, mohl to udělat i Dominik."
+      "Zdeněk odešel ze skladu kolem 18:18 směr Vigel 5. Dva lidé ho v tu chvíli následovali.",
+      "Přepravku jsem položil podle pokynu vedle G01. Viděl jsem ji, ale neotevíral jsem ji.",
+      "U dispečinku jsem zahlédl Luboše a u G02 Josefa. Vzduchovou cestu ke Vigelu 5 ale kontroluje kamera."
     ],
     clueName: "Skladová kamera",
-    clue: "Záznam ukazuje, že Zdeněk odešel ze skladu v 18:18. Za ním šly dvě osobní stíny, obě mimo záběr."
+    clue: "Kamera zachycuje Zdeňka, který odešel ze skladu v 18:18. Skladový průchod byl otevřený i po 18:23."
   },
   {
     name: "Josef Svozil",
     short: "JS",
-    role: "Řezač",
+    role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Během incidentu jsem byl u G02 a čekal na další kus. Kromě kovového cinknutí jsem nic neslyšel.",
-      "Od Vigelu 5 jsem viděl jen tělo a rameno osoby u ovládání. Tvář jsem nerozpoznal.",
-      "Možná to nebyl úmyslný pohyb stroje. Roman tvrdí, že tam byl Luboš, a Veroslav zase Michala."
+      "V 18:23 jsem byl u G02 a čekal na volný program. Do pohybové zóny G01 jsem nevstupoval.",
+      "Slyšel jsem kovový náraz a varovný signál. Po něm někdo rychle odešel od Vigelu 5.",
+      "Michala jsem předtím viděl u ovládacího panelu G01. Tvář osoby po nárazu jsem ale nezaostřil."
     ],
     clueName: "Zvukový záznam",
-    clue: "Záznam zachycuje příkaz, kovový náraz a po něm tři kroky. Z hlasu nelze bezpečně určit mluvčího."
+    clue: "Zvukový záznam zachycuje varování G01, náraz a rychlé kroky směrem ke skladu."
   },
   {
     name: "Luboš Berka",
     short: "LB",
-    role: "Dispečer",
+    role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Zdeněk mi řekl, že bude mít kontrolní schůzku u Vigelu 5. Neprozradil, s kým.",
-      "Ve 18:20 jsem povolil změnu pracovní zóny. Povolení musel schválit alespoň jeden autorizovaný obsluha.",
-      "Kamery nemají jasný obraz. Každý podezřelý mohl během několika sekund odejít jinou cestou."
+      "Zdeněk mi ve 18:16 oznámil kontrolu nového G-kódu u Vigelu 5. Neřekl mi, kdo mu má asistovat.",
+      "Ve 18:20 jsem povolil změnu pracovního programového režimu. Povolení bylo potvrzeno až od obsluhy G01.",
+      "Kamera u Vigelu 5 měla ve 18:23 přerušení obrazu na sedm sekund. Právě tehdy se rozhodovalo, jestli byl pohyb stroje úmyslný."
     ],
     clueName: "Dispečerský log",
-    clue: "Autorizační systém zaznamenal jiný kontext povolení u G01 i G02. Jedna položka byla později ručně upravena."
+    clue: "Programový režim G01 změnila autorizovaná obsluha ve 18:20. Dispečink neukazuje, kdo jej skutečně potvrdil."
   }
 ];
 
 const sceneClues = [
-  { name: "Místo činu", text: "Zdeněk leží u Vigelu 5. V okolí jsou modré vlákno, kovová fréza a otisk jedné rukavice." },
-  { name: "Vstupní záznam", text: "Každý podezřelý prošel bezpečnostní bránou mezi 18:17 a 18:25. Předcházení je možné přes skladový průchod." },
-  { name: "Technický zápis", text: "G01 provedl jeden nečekaný pohyb, G02 zůstal v klidu. Po středu cesty u Vigelu 5 se šmouha programového signálu rozděluje." }
+  { name: "Místo činu", text: "Zdeněk leží u Vigelu 5. Vedle těla je kus modré látky a otisk ruky na bezpečnostním panelu." },
+  { name: "Vstupní záznam", text: "Každý podezřelý prošel bezpečnostní bránou mezi 18:17 a 18:25. Ze skladu vedou dvě cesty k Vigelu 5." },
+  { name: "Technický zápis", text: "G01 provedl jeden nečekaný pohyb a G02 zůstal v klidu. Ovládání se ve 18:22 přepnulo z automatického režimu na ruční." }
 ];
 
 const culpritFacts = [
