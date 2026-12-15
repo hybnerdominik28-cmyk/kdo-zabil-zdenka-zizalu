@@ -4,104 +4,99 @@ const people = [
     short: "DH",
     role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Zdeněk mi ve 18:14 řekl, že má kontrolovat nový příkaz u Vigelu 5. Potom jsem vrátil papíry do dispečinku.",
-      "Ve 18:22 jsem byl u G02 a dělal dohled nad pořadníkem výroby. Nebyl jsem u G01.",
-      "Viděl jsem Veroslava odejít od G02 směrem ke skladu. Podle jeho vlastního vysvětlení šel hledat Zdeňka."
+      "Zdeněk svolal schůzku u Vigelu 5. Prý odhalil, kdo podváděl v soutěži o Zlatého šneka. Já soutěžil čestně. Tedy skoro.",
+      "Ve 18:22 jsem rovnal pořadník výroby. Srovnal jsem i hrnek. Pak někdo hrnek znovu posunul. Podezřelé.",
+      "Veroslav se tváří jako nevinný, ale poslední dobou chodí kolem trofeje s křídou. Prý kvůli měření. Křídou."
     ],
-    clueName: "Rozpis směny",
-    clue: "Rozpis potvrzuje: Dominik kontroloval G02, Veroslav krátce vybíhal ke skladu a Michal zůstal u ovládání G01."
+    clueName: "Dominikův pořadník",
+    clue: "Dominikův pořadník směny je seřazený podle času, abecedy i velikosti hrnků. Čas 18:23 je dopsaný zeleným perem."
   },
   {
     name: "Veroslav Schmidt",
     short: "VS",
     role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Zdeněk odmítl můj upravený G-kód potvrdit. Řekl, že nejprve chce ověřit bezpečnostní zónu.",
-      "Od 18:21 do 18:24 jsem opravoval G02. Stroj i ovládací panel měl jsem v pořádku.",
-      "Luboš mi říkal, že Zdeněk dostal pokyn od obsluhy G01. Nevím, zda šlo o Michala nebo o někoho jiného."
+      "Zlatého šneka jsem navrhl já. Je to umění. Zdeněk tvrdil, že je to obyčejný šnek s helmou. Proto jsme se pohádali.",
+      "V 18:23 jsem byl u svého pracoviště. Zapsal jsem si to do notesu. Notes jsem našel až včera.",
+      "Ondřej říkal, že slyšel cinknutí, ale jeho hodinky odbíjejí každou půlhodinu. Jsou to velmi hlučné hodinky."
     ],
-    clueName: "Kamera G02",
-    clue: "Ve 18:21 a 18:24 je Veroslav jasně vidět u G02. V kritické době proto nebyl u ovládání G01."
+    clueName: "Veroslavův náčrtek",
+    clue: "Veroslavův notes obsahuje šest návrhů trofeje. Sedmý obrázek je podobný Zdeňkově poznámce: „Tohle už někdo zkoušel.“"
   },
   {
     name: "Michal Fukárek",
     short: "MF",
     role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Zdeněk měl u G01 zkontrolovat středový pohyb. Ptali jsme se, jestli je v nové poloze bezpečný.",
-      "Panel G01 jsem ovládal od 18:20. Potom jsem slyšel upozornění a Zdeněk stál blízko stroje.",
-      "Josefa jsem viděl u G02. Nebyl jsem si jistý, jestli Roman nebo Luboš seděl u dispečinku."
+      "Zdeněk chtěl před vyhlášením vítěze Zlatého šneka přehrát krátkou nahrávku. Já mu jen půjčil diktafon. Byl vypnutý. Asi.",
+      "Ve 18:23 jsem zrovna hledal tlačítko přehrávání. Našel jsem tlačítko hlasitosti. Hala to ví.",
+      "Josef říká, že nic neslyšel. To je zvláštní. Jeho sluchátka jsou slyšet i přes zeď."
     ],
-    clueName: "Záznam ovládání",
-    clue: "Účet obsluhy G01 zadal ve 18:22 příkaz. Log ale neumí bezpečně určit konkrétního uživatele."
+    clueName: "Michalův diktafon",
+    clue: "Diktafon obsahuje několik vteřin prázdného šumu a pak hlas: „Ne, ne tuhle trofej.“ Nahrávka končí před jménem."
   },
   {
     name: "Ondřej Němec",
     short: "ON",
     role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Ve 18:21 jsem kontroloval nouzové zastavení u G01 i G02. Oba stroje fungovaly správně.",
-      "Před incidentem jsem viděl Zdeňka u Vigelu 5. Michal byl tehdy blízko ovládacího panelu G01.",
-      "Po nárazu se stroje zastavily samy. Podle stop se programový pohyb spustil z ovládání G01."
+      "Poctivě jsem kontroloval Vigely. Všechny. Některé dvakrát, protože jednička vypadá jako sedmička, když jste unavený.",
+      "Když jsem dorazil k Vigelu 5, Zdeněk už ležel na zemi a Zlatý šnek vedle něj. Nikdo neměl právo na další kontrolu.",
+      "Luboš si poslední týden půjčoval klíč od vitríny. Prý potřeboval vyměnit žárovku. Ve vitríně žádná žárovka není."
     ],
-    clueName: "Údržbářský protokol",
-    clue: "Všechny stroje fungovaly až do 18:22. Po změně kódu se G01 sám pohyboval, G02 zůstal v klidu."
+    clueName: "Ondřejův kontrolní list",
+    clue: "Ondřejův kontrolní list potvrzuje, že si půjčil klíč od vitríny v 18:17 a vrátil ho až po nehodě. U důvodu stojí: „Vyměnit žárovku.“ Vitrína žádnou nemá."
   },
   {
     name: "Roman Beran",
     short: "RB",
     role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Zdeněk odešel ze skladu kolem 18:18 směr Vigel 5. Dva lidé ho v tu chvíli následovali.",
-      "Přepravku jsem položil podle pokynu vedle G01. Viděl jsem ji, ale neotevíral jsem ji.",
-      "U dispečinku jsem zahlédl Luboše a u G02 Josefa. Cestu od skladu k Vigelu 5 ale pokrývá kamera."
+      "Já Zlatého šneka neukradl. Jen jsem si ho na chvíli půjčil, abych zjistil, jestli je z pravého zlata. Není. Je z mosazi. A je těžký.",
+      "Ve 18:18 jsem šel kolem Vigelu 5. Zdeněk tam ještě žil. Tedy… mluvil. O trofeji.",
+      "Luboš tvrdí, že jsem mu trofej prodal. Já tvrdím, že jsem mu ji jen ukázal. Rozdíl je účetní."
     ],
-    clueName: "Skladová kamera",
-    clue: "Kamera zachycuje Zdeňka, který odešel ze skladu v 18:18. Skladový průchod byl otevřený i po 18:23."
+    clueName: "Romanův vážicí lístek",
+    clue: "Lístek potvrzuje, že Roman zvážil Zlatého šneka. Na lístku ulpěl jemný mosazný prášek, stejný jako na poškozeném podstavci trofeje."
   },
   {
     name: "Josef Svozil",
     short: "JS",
     role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "V 18:23 jsem byl u G02 a čekal na volný program. Do pohybové zóny G01 jsem nevstupoval.",
-      "Slyšel jsem kovový náraz a varovný signál. Po něm někdo rychle odešel od Vigelu 5.",
-      "Michala jsem předtím viděl u ovládacího panelu G01. Tvář osoby po nárazu jsem ale nezaostřil."
+      "Zdeněk mě požádal, abych zazvonil na začátek vyhlášení. Zvonil jsem. Pak mi řekli, že to byl zvonek na svačiny.",
+      "Ve 18:23 jsem měl špunty v uších. Ne kvůli práci. Zkoušel jsem, jestli opravdu tlumí zvonky.",
+      "Roman si odnesl trofej zvážit. Tvrdil, že ji vrátí. Lidé často říkají, že věci vrátí."
     ],
-    clueName: "Zvukový záznam",
-    clue: "Zvukový záznam zachycuje varování G01, náraz a rychlé kroky směrem ke skladu."
+    clueName: "Josefovy špunty",
+    clue: "Špunty tlumí zvuk až překvapivě dobře. Jeden z nich našli u Vigelu 5; druhý byl v Josefově kapse."
   },
   {
     name: "Luboš Berka",
     short: "LB",
     role: "Zaměstnanec ZF Rychnov",
     lines: [
-      "Zdeněk mi ve 18:16 oznámil kontrolu nového G-kódu u Vigelu 5. Neřekl mi, kdo mu má asistovat.",
-      "Ve 18:20 jsem povolil změnu pracovního programového režimu. Povolení bylo potvrzeno až od obsluhy G01.",
-      "Kamera u Vigelu 5 měla ve 18:23 přerušení obrazu na sedm sekund. Právě tehdy se rozhodovalo, jestli byl pohyb stroje úmyslný."
+      "Zdeněk mi řekl, že při vyhlášení odhalí podvodníka. Upozornil jsem ho, že slovo „podvodník“ je v zápisu příliš dlouhé.",
+      "Ve 18:23 jsem byl u nástěnky. Kontroloval jsem, jestli vítěz dostane den volna. Nedostane.",
+      "Roman mi nabízel trofej za cenu, která se měnila podle toho, kdo se ptal."
     ],
-    clueName: "Dispečerský log",
-    clue: "Programový režim G01 změnila autorizovaná obsluha ve 18:20. Dispečink neukazuje, kdo jej skutečně potvrdil."
+    clueName: "Lubošův zápis",
+    clue: "V zápisu je soutěž o Zlatého šneka označená jako „dobrovolná“. Vedle toho je připsáno: „Výherce získá pátek bez porady.“"
   }
 ];
 
 const sceneClues = [
-  { name: "Místo činu", text: "Zdeněk leží u Vigelu 5. Vedle něj je kus modré látky a na bezpečnostním panelu otisk ruky." },
-  { name: "Záznam VIGEL 1", text: "U VIGELU 1 zůstala nedokončená kontrola směny. Někdo odtud odešel krátce před incidentem." },
-  { name: "Záznam VIGEL 2", text: "Na ovládacím listu VIGELU 2 je poznámka o krátké přestávce ve 18:22." },
-  { name: "Záznam VIGEL 3", text: "Na pracovním stole u VIGELU 3 leží dva rozpisy s odlišným časem." },
-  { name: "Záznam VIGEL 4", text: "U VIGELU 4 je odložená ochranná rukavice. Zatím není jisté, komu patří." },
-  { name: "Technický zápis", text: "Záznamy potvrzují, že pracovní rameno stroje G01 provedlo ve 18:23 nečekaný pohyb. Stroj G02 v tu dobu stál. Ovládání G01 bylo ve 18:22 přepnuto z automatického režimu na ruční." },
-  { name: "Záznam VIGEL 6", text: "U VIGELU 6 je rozpracovaný kus, který byl opuštěn před dokončením směny." },
-  { name: "Záznam VIGEL 7", text: "Záznam stroje VIGEL 7 ukazuje běžný provoz bez přerušení." },
-  { name: "Záznam VIGEL 8", text: "U VIGELU 8 je odložený pracovní plán. Čas poslední úpravy je 18:19." },
-  { name: "Záznam VIGEL 9", text: "VIGEL 9 byl v kritickou dobu mimo provoz. K jeho ovládacímu panelu nikdo nepřistupoval." },
-  { name: "Záznam VIGEL 10", text: "U VIGELU 10 leží měřidlo vrácené na jiné místo, než předepisuje dílenský řád." },
-  { name: "Záznam VIGEL 11", text: "Kontrolní list VIGELU 11 je podepsaný, ale čas podpisu se neshoduje se směnovým rozpisem." },
-  { name: "Log G01", text: "G01 změnil ve 18:22 režim ovládání z automatického na ruční. Systém zaznamenal společný účet obsluhy, nikoli konkrétní jméno." },
-  { name: "Log G02", text: "G02 byl v 18:23 v klidu. Jeho záznam nepotvrzuje, kdo se pohyboval v okolí." },
-  { name: "Skladová kamera", text: "Kamera zachycuje Zdeňka, který odešel ze skladu v 18:18. Skladový průchod zůstal otevřený i po incidentu." },
-  { name: "Dispečerský záznam", text: "Ve 18:20 bylo povoleno přepnutí G01 do ručního režimu. Záznam neuvádí, kdo příkaz u stroje potvrdil." }
+  { name: "Místo činu", text: "Zdeněk leží u Vigelu 5. Vedle něj je převržená mosazná trofej Zlatý šnek a po podlaze jsou rozsypané konfety. Podstavec je poškozený, nese jemný mosazný prášek a někdo vedle něj nechal vzkaz „v pátek bez porady“. Zatím není jasné, kdo se ho dotkl naposledy." },
+  { name: "Záznam VIGEL 1", text: "U Vigelu 1 někdo přepsal pořadník směny. Nový čas 18:23 je napsaný zeleným inkoustem a velmi sebevědomým rukopisem." },
+  { name: "Záznam VIGEL 2", text: "U Vigelu 2 leží návrh hlasovacího lístku. Vítěz soutěže měl dostat pátek bez porady. Motiv se právě stal srozumitelnějším." },
+  { name: "Záznam VIGEL 3", text: "U Vigelu 3 je náčrtek trofeje, kde má šnek osm nohou. Zdeněk připsal: „To je pavouk. A stejně jsem nehlasoval.“" },
+  { name: "Záznam VIGEL 4", text: "U Vigelu 4 je nalezená obálka od mosazného leštidla. Na obálce je seznam sedmi jmen a poznámka „všichni tvrdí, že ne“." },
+  { name: "Záznam VIGEL 6", text: "U Vigelu 6 někdo nechal zmuchlanou pozvánku na vyhlášení. Na zadní straně stojí: „Zdeněk dnes řekne, kdo soutěž zmanipuloval.“" },
+  { name: "Záznam VIGEL 7", text: "U Vigelu 7 je odložený hrnek s nápisem NEJLEPŠÍ KOLEGA. Uvnitř je čaj. Na dně je lístek: „Hlasování bylo anonymní. Skoro.“" },
+  { name: "Záznam VIGEL 8", text: "U Vigelu 8 leží vážicí lístek na trofej. Hmotnost je zapsaná třikrát, protože první dvě čísla se Romanovi nelíbila." },
+  { name: "Záznam VIGEL 9", text: "U Vigelu 9 stojí malá krabička se špunty do uší. Jeden špunt chybí a druhý slyší jen velmi málo." },
+  { name: "Záznam VIGEL 10", text: "U Vigelu 10 se našel klíč od vitríny. Přiložený štítek říká „na žárovku“, přestože vitrína žádnou nemá." },
+  { name: "Záznam VIGEL 11", text: "U Vigelu 11 je diktafon s krátkou nahrávkou: „Jestli to dnes řekne, jsme všichni v…“ Zbytek přehluší zvonek na svačinu." }
 ];
 
 const locations = [
@@ -109,50 +104,53 @@ const locations = [
     id: `v${i + 1}`,
     name: `VIGEL ${i + 1}`,
     type: "machine",
-    person: ({ 1: 0, 8: 5, 11: 3 })[i + 1] ?? null,
-    clue: i === 4 ? 0 : i + 1
-  })),
-  { id: "g01", name: "G01", type: "machine", person: 2, clue: 12 },
-  { id: "g02", name: "G02", type: "machine", person: 1, clue: 13 },
-  { id: "warehouse", name: "Sklad", type: "room", person: 4, clue: 14 },
-  { id: "dispatch", name: "Dispečink", type: "room", person: 6, clue: 15 }
+    person: ({ 1: 0, 2: 1, 3: 2, 4: 3, 6: 4, 7: 5, 8: 6 })[i + 1] ?? null,
+    clue: i === 4 ? 0 : i < 4 ? i + 1 : i
+  }))
 ];
 
 const culpritFacts = [
   {
-    method: "upravil bezpečnostní nastavení G01, přivedl Zdeňka do jeho pracovní zóny a spustil nečekaný pohyb",
-    evidence: "rozpis práce a modré vlákno vedou k pracovnímu postavení Dominika"
+    motive: "zabránit Zdeňkovi odhalit, že přepsal výsledky soutěže, aby získal pátek bez porady",
+    method: "připravil trofej tak, aby při slavnostním vyhlášení spadla. Zdeněk přišel o život, když se u Vigelu 5 pokoušel šneka zachránit.",
+    evidence: "zelený inkoust na upraveném pořadníku odpovídá Dominikovu peru a jeho podpisu na původním výsledku."
   },
   {
-    method: "změnil pracovní kód G01, přivedl Zdeňka k displeji a v kritické chvíli spustil nečekaný pohyb",
-    evidence: "rozpis G-kódů, zvukový záznam a stopa rukavice vedou k Veroslavovi"
+    motive: "utajit, že si Veroslav přivlastnil cizí návrh Zlatého šneka",
+    method: "připravil trofej tak, aby při slavnostním vyhlášení spadla. Zdeněk přišel o život, když se u Vigelu 5 pokoušel šneka zachránit.",
+    evidence: "náčrtek v notesu má stejnou drobnou chybu jako značka na úchytu trofeje, kterou Veroslav ve svých návrzích opakoval."
   },
   {
-    method: "změnil ovládací parametry G01, nalákal Zdeňka k stroji a spustil přesný pohyb při 18:23",
-    evidence: "záznam ovládání, modré vlákno a část záznamu kamery vedou k Michalovi"
+    motive: "zabránit Zdeňkovi zveřejnit nahrávku, na které se Michal chlubí sedmi hlasy pro sebe",
+    method: "připravil trofej tak, aby při slavnostním vyhlášení spadla. Zdeněk přišel o život, když se u Vigelu 5 pokoušel šneka zachránit.",
+    evidence: "Michalův diktafon obsahuje zvuk příprav u trofeje a jeho hlas těsně před tím, než se ozval náraz."
   },
   {
-    method: "zneužil technické oprávnění u G01, přesunul Zdeňka do nebezpečné zóny a spustil servisní pohyb",
-    evidence: "servisní heslo, stopy oleje a údržbářský protokol vedou k Ondřejovi"
+    motive: "utajit, že Ondřej podepisoval denní kontrolu vitríny, která v dílně vůbec neexistovala",
+    method: "připravil trofej tak, aby při slavnostním vyhlášení spadla. Zdeněk přišel o život, když se u Vigelu 5 pokoušel šneka zachránit.",
+    evidence: "Ondřejův kontrolní list dokládá, že měl jako jediný přístup k vitríně i k její evidenci."
   },
   {
-    method: "u Vigelu 5 Zdeňka zneškodnil kovovou frézou a její pohyb maskoval před spuštěním G01",
-    evidence: "stopa bedny, sklady pohybu a otisk rukavice vedou k Romanovi"
+    motive: "zabránit Zdeňkovi prozradit, že Roman trofej zvážil a nabízel ji Lubošovi k prodeji",
+    method: "připravil trofej tak, aby při slavnostním vyhlášení spadla. Zdeněk přišel o život, když se u Vigelu 5 pokoušel šneka zachránit.",
+    evidence: "Romanův vážicí lístek má otisk mosazného leštidla, které se našlo na místě činu."
   },
   {
-    method: "přinutil Zdeňka stát u G01, změnil pohyb stroje a následně tělo před Vigel 5 překryl",
-    evidence: "pozice u G02, zvukový záznam a kovová stopa vedou k Josefovi"
+    motive: "utajit, že Josef během hlasování rozdával špunty, aby nikdo neslyšel jeho vlastní kampaň",
+    method: "připravil trofej tak, aby při slavnostním vyhlášení spadla. Zdeněk přišel o život, když se u Vigelu 5 pokoušel šneka zachránit.",
+    evidence: "chybějící špunt z Josefovy krabičky se našel zaklíněný pod podstavcem trofeje."
   },
   {
-    method: "provizorně upravil povolení G01, přivedl Zdeňka k stroji a spustil nečekaný pohyb z dispečinku",
-    evidence: "autorizace příkazu, dispečerský log a změna kamery vedou k Lubošovi"
+    motive: "zabránit Zdeňkovi odhalit, že Luboš tajně změnil pravidla, aby vítěz nedostal slíbený den volna",
+    method: "připravil trofej tak, aby při slavnostním vyhlášení spadla. Zdeněk přišel o život, když se u Vigelu 5 pokoušel šneka zachránit.",
+    evidence: "Lubošův zápis obsahuje stejnou větu jako vzkaz nalezený u poškozeného podstavce trofeje."
   }
 ];
 
 const app = document.getElementById("app");
 const found = new Set();
-let activePerson = null;
 let currentLocationId = "v5";
+let portraitCounter = 0;
 
 // Runtime randomization means neither the player nor the loaded screen knows the culprit.
 const randomValues = new Uint32Array(1);
@@ -163,9 +161,9 @@ function titleScreen() {
   app.innerHTML = `
     <section class="title-screen">
       <div class="title-card">
-        <div class="case-label">Sedm svědků · jedna směna</div>
+        <div class="case-label">Sedm podezřelých · jeden šnek</div>
         <h1>Kdo zabil Zdeňka Žížalu</h1>
-        <p>ZF Rychnov u Jablonce · sedm svědků · žádná jistota</p>
+        <p>ZF Rychnov u Jablonce · místo činu s občerstvením</p>
         <button class="play-btn" id="play">Hrát</button>
       </div>
     </section>
@@ -186,12 +184,12 @@ function gameScreen() {
           <h2>Případ: Zdeněk Žížala</h2>
           <small id="locationCaption">ZF Rychnov u Jablonce · Vigel 5 · 18:23</small>
         </div>
-        <button class="clue-count" id="openAccuse">Vyšetřovat · <span id="count">${found.size}</span> stop</button>
+        <button class="clue-count" id="openAccuse">Zápisník · <span id="count">${found.size}</span> stop</button>
       </header>
 
       <aside class="machine-map">
         <h3>Výrobní linka</h3>
-        <p class="map-hint">Vyberte místo na mapě haly</p>
+        <p class="map-hint">Vyberte Vigel · zelená tečka = podezřelý</p>
         <div class="machine-grid" id="machineGrid">
           ${locations.map(location => `
             <button type="button" class="machine ${location.id === currentLocationId ? "current" : ""} ${location.person !== null ? "occupied" : ""}"
@@ -223,8 +221,9 @@ function gameScreen() {
 
     <div class="accuse-panel hidden" id="accusePanel">
       <div class="accuse-card">
-        <h2>Který podezřelý je vrah?</h2>
-        <p>Všechny odpovědi musí být shodné se stopami. Vrah nemá jisté alibi.</p>
+        <h2>Vyšetřovací zápisník</h2>
+        <div class="notebook-evidence" id="notebookEvidence"></div>
+        <p>Prohlédněte stopy, porovnejte výpovědi a pak vyberte, koho obviníte.</p>
         <div class="accuse-grid">
           ${people.map((person, index) => `
             <button class="accuse-btn" data-suspect="${index}">
@@ -249,6 +248,10 @@ function gameScreen() {
     document.getElementById("dialogue").classList.add("hidden");
   });
   document.getElementById("openAccuse").addEventListener("click", () => {
+    const notebook = document.getElementById("notebookEvidence");
+    notebook.innerHTML = found.size
+      ? [...found].map(name => `<article class="notebook-entry"><strong>${name}</strong><p>${clueText(name)}</p></article>`).join("")
+      : '<p class="notebook-empty">Zápisník je zatím prázdný. Prohlédněte Vigel 5 a hledejte podezřelé po hale.</p>';
     document.getElementById("accusePanel").classList.remove("hidden");
   });
   document.getElementById("cancelAccuse").addEventListener("click", () => {
@@ -261,6 +264,7 @@ function gameScreen() {
 }
 
 function portrait(person, index, large = false) {
+  const clipId = `portrait-clip-${portraitCounter++}`;
   const palettes = [
     ["#d9aa82", "#42372f", "#39717a"],
     ["#efc49a", "#64462f", "#826447"],
@@ -273,8 +277,8 @@ function portrait(person, index, large = false) {
   const [skin, hair, shirt] = palettes[index];
   return `
     <svg class="portrait ${large ? "portrait-large" : ""}" viewBox="0 0 100 100" role="img" aria-label="Portrét: ${person.name}">
-      <defs><clipPath id="portrait-clip-${index}"><circle cx="50" cy="50" r="48"/></clipPath></defs>
-      <g clip-path="url(#portrait-clip-${index})">
+      <defs><clipPath id="${clipId}"><circle cx="50" cy="50" r="48"/></clipPath></defs>
+      <g clip-path="url(#${clipId})">
         <rect width="100" height="100" fill="#d5d0be"/>
         <path d="M5 108 Q8 74 31 71 L69 71 Q92 75 96 108" fill="${shirt}"/>
         <path d="M31 40 Q29 13 51 13 Q75 14 71 44 L69 67 Q63 78 50 78 Q36 77 30 63Z" fill="${skin}"/>
@@ -325,6 +329,9 @@ function renderLocation() {
       <strong>Prohlédnout místo</strong><br>${clue.name}
     </button>
   `;
+  scene.classList.remove("scene-arrive");
+  void scene.offsetWidth;
+  scene.classList.add("scene-arrive");
   document.getElementById("inspectLocation").addEventListener("click", () => {
     found.add(clue.name);
     updateClueCount();
@@ -366,12 +373,15 @@ function showOpeningAnimation() {
   intro.innerHTML = `
     <div class="intro-scene">
       <div class="intro-topline">ZF RYCHNOV U JABLONCE <span>18:23</span></div>
-      <div class="intro-machine"><div class="intro-arm"></div><div class="intro-warning">G01 · POZOR</div></div>
+      <div class="intro-machine">
+        <div class="intro-warning">VIGEL 5 · SLAVNOSTNÍ CHVÍLE</div>
+        <div class="intro-trophy"><span class="trophy-snail">🐌</span><span>ZLATÝ ŠNEK</span></div>
+      </div>
       <div class="intro-person"><div class="intro-head"></div><div class="intro-body"></div></div>
       <div class="intro-flash"></div>
-      <div class="intro-caption intro-caption-one">Zdeněk přišel zkontrolovat změnu programu.</div>
-      <div class="intro-caption intro-caption-two">Stroj se nečekaně dal do pohybu.</div>
-      <div class="intro-caption intro-caption-three">O několik minut později…</div>
+      <div class="intro-caption intro-caption-one">Zdeněk svolal všechny: „Vím, kdo podváděl o Zlatého šneka!“</div>
+      <div class="intro-caption intro-caption-two">Trofej se převrhla. Směna ztichla.</div>
+      <div class="intro-caption intro-caption-three">O pár minut později ležel Zdeněk u Vigelu 5.</div>
       <div class="intro-end"><strong>VÝSTRAHA · LINKA ZASTAVENA</strong><span>Vyšetřování začíná.</span></div>
       <button type="button" class="intro-skip" id="skipIntro">Přeskočit animaci</button>
     </div>`;
@@ -398,18 +408,20 @@ function showOpeningAnimation() {
 }
 
 function openDialogue(index) {
-  activePerson = index;
   const person = people[index];
 
   document.getElementById("dialogue").classList.remove("hidden");
-  document.getElementById("dialogueName").innerHTML = `${portrait(person, index)} <span>${person.name} · ${person.role}</span>`;
+  const portraitHolder = document.createElement("span");
+  portraitHolder.innerHTML = portrait(person, index);
+  const nameHolder = document.getElementById("dialogueName");
+  nameHolder.replaceChildren(portraitHolder.firstElementChild, document.createTextNode(`${person.name} · ${person.role}`));
   document.getElementById("dialogueText").textContent = person.lines[0];
 
   const options = document.getElementById("dialogueOptions");
   options.innerHTML = `
-    <button class="primary-btn" data-line="1">Ptát se na 18:23</button>
-    <button class="primary-btn" data-line="2">Ptát se na ostatní podezřelé</button>
-    <button class="primary-btn" id="clueBtn">Požadovat důkaz</button>
+    <button class="primary-btn" data-line="1">Kde jste byl v 18:23?</button>
+    <button class="primary-btn" data-line="2">Co víte o Zlatém šnekovi?</button>
+    <button class="primary-btn" id="clueBtn">Prověřit jeho věci</button>
   `;
   options.querySelectorAll("[data-line]").forEach(button => {
     button.addEventListener("click", () => {
@@ -425,6 +437,13 @@ function openDialogue(index) {
 
 function updateClueCount() {
   document.getElementById("count").textContent = found.size;
+}
+
+function clueText(name) {
+  const sceneClue = sceneClues.find(clue => clue.name === name);
+  if (sceneClue) return sceneClue.text;
+  const person = people.find(suspect => suspect.clueName === name);
+  return person ? person.clue : "Záznam je v zápisníku, ale jeho původ se nepodařilo určit.";
 }
 
 let clueTimer;
@@ -448,12 +467,14 @@ function showResult(index) {
       <h2>${correct ? "Správně: tohle je vrah" : "Špatná osoba"}</h2>
       <div class="result-copy">
         ${correct ? `
-          <p><strong>${culprit.name}</strong> Zdeňka Žížalu zabil tak, že ${culpritFacts[culpritIndex].method}.</p>
-          <p>Rozhodující byla kombinace několika zdánlivě oddělených stop: ${culpritFacts[culpritIndex].evidence}. Zdeněk tak nebyl oběť náhodné poruchy, ale cílené manipulace.</p>
+          <p><strong>${culprit.name}</strong> zavraždil Zdeňka kvůli soutěži o Zlatého šneka. Motivem bylo ${culpritFacts[culpritIndex].motive}.</p>
+          <p><strong>${culprit.name}</strong> ${culpritFacts[culpritIndex].method}</p>
+          <p>Rozhodující důkaz: ${culpritFacts[culpritIndex].evidence} Všichni ostatní také něco tajili — všechno od upraveného hlasování až po žárovku, která ve vitríně nikdy nebyla.</p>
         ` : `
-          <p><strong>${person.name}</strong> měl motiv nebo možnost, ale stopy mu nejsou jednoznačně přiřaditelné.</p>
-          <p>Za vrahem se nakonec ukázal <strong>${culprit.name}</strong>. Tato osoba ${culpritFacts[culpritIndex].method}.</p>
-          <p>Klíčové důkazy: ${culpritFacts[culpritIndex].evidence}. Vrah proto nebyl odhalen z jediné věci, ale z kombinace času, pohybu a technických stop.</p>
+          <p><strong>${person.name}</strong> měl motiv, ale jeho stopa sama o sobě nestačí. Na rozdíl od porady, kde většinou nestačí ani tři prezentace.</p>
+          <p>Vrah je <strong>${culprit.name}</strong>. Motivem bylo ${culpritFacts[culpritIndex].motive}.</p>
+          <p><strong>${culprit.name}</strong> ${culpritFacts[culpritIndex].method}</p>
+          <p>Klíčový důkaz: ${culpritFacts[culpritIndex].evidence} Ostatní podezřelí také něco tajili — třeba upravené hlasování nebo žárovku, která nikdy neexistovala.</p>
         `}
       </div>
       <button class="play-btn" id="restart">Nový náhodný případ</button>
