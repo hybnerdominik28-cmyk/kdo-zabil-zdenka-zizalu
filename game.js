@@ -88,7 +88,7 @@ const people = [
 const sceneClues = [
   { name: "Místo činu", text: "Zdeněk leží u Vigelu 5. Vedle těla je kus modré látky a otisk ruky na bezpečnostním panelu." },
   { name: "Vstupní záznam", text: "Každý podezřelý prošel bezpečnostní bránou mezi 18:17 a 18:25. Ze skladu vedou dvě cesty k Vigelu 5." },
-  { name: "Technický zápis", text: "G01 provedl jeden nečekaný pohyb a G02 zůstal v klidu. Ovládání se ve 18:22 přepnulo z automatického režimu na ruční." }
+  { name: "Technický zápis", text: "Záznam ze stroje G01 potvrzuje, že se jeho pracovní rameno ve 18:23 nečekaně pohnulo. Stroj G02 ve stejnou dobu žádný pohyb nezaznamenal. O minutu dříve byl u G01 přepnut režim ovládání z automatického na ruční." }
 ];
 
 const culpritFacts = [
